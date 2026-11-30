@@ -47,6 +47,28 @@ I learn by breaking things. Hand me a stack I've never touched and a deadline, a
 <tr>
 <td width="50%" valign="top">
 
+**[tripwire](https://github.com/RohanGlitched/tripwire)** &nbsp;<sub>RL · ROBOTICS</sub>
+
+A Halo RL environment where a language model learns what makes a humanoid fall, graded in MuJoCo on hidden reruns.
+
+<sub>`model → place objects → Unitree G1 policy in MuJoCo → fall rate`</sub><br>
+<sub>[code ↗](https://github.com/RohanGlitched/tripwire) &nbsp;·&nbsp; [trip atlas ↗](https://github.com/RohanGlitched/tripwire#what-we-found-before-training-anything)</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[golem](https://github.com/RohanGlitched/golem)** &nbsp;<sub>ROBOTICS · EVALS</sub>
+
+Robot requirements that run as physics tests: each line of a spec becomes MuJoCo trials and a hunt for the push that breaks it.
+
+<sub>`spec → MuJoCo trials → breaking push → gate`</sub><br>
+<sub>[code ↗](https://github.com/RohanGlitched/golem)</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 **[countertop](https://github.com/RohanGlitched/countertop)** &nbsp;<sub>AGENTS · MCP</sub>
 
 Test any MCP server the way a smart display would: by voice, with its MCP App views on screen.
